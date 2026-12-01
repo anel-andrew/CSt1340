@@ -1,0 +1,90 @@
+/* Add space around both pages and keep the text easy to read. */
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #fffaf3;
+    color: #292323;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Give the bookshop name a dark banner with white text. */
+h1 {
+    padding: 16px;
+    background-color: black;
+    color: white;
+}
+
+/* Use crimson for section headings, matching the homepage. */
+h2 {
+    padding: 8px 12px;
+    background-color: crimson;
+    color: white;
+}
+
+/* Underline links so visitors can easily recognise them. */
+a {
+    color: #941537;
+    text-decoration: underline;
+}
+
+/* Make the opening hours, contact details and catalogue tables easy to scan. */
+table {
+    width: 100%;
+    margin: 16px 0 24px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Show the catalogue title above its table. */
+caption {
+    padding-bottom: 8px;
+    text-align: left;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Separate the cells and let longer book titles wrap onto another line. */
+th,
+td {
+    padding: 10px;
+    border: 1px solid #cbbfbb;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+/* Use white text on a dark background for all table headings. */
+th {
+    background-color: darkslategray;
+    color: white;
+}
+
+/* Shade every second row to help readers follow it across the table. */
+tbody tr:nth-child(even) {
+    background-color: #f6eee8;
+}
+
+/* Keep the stock status readable through both words and colour. */
+.in-stock {
+    color: #176338;
+    font-weight: bold;
+}
+
+.out-of-stock {
+    color: #9c2432;
+    font-weight: bold;
+}
+
+/* Leave more room for the five catalogue columns on a small screen. */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+} 
