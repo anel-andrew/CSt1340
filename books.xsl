@@ -21,7 +21,7 @@
                 <main>
                     <h1>Cottage Bookshop</h1>
                     <!-- Change index.html here if the homepage has a different name. -->
-                    <p><a href="index.html">Back to bookshop</a></p>
+                    <p><a href="page1.html">Back to bookshop</a></p>
 
                     <table>
                         <caption>Book catalogue</caption>
