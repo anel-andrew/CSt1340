@@ -1,10 +1,17 @@
 <!ELEMENT catalogue (book+)>
-<!ELEMENT book (title,author,genre,price,availability)>
+
+<!ELEMENT book (title, author, genre, price, image, availability)>
+
+<!ATTLIST book id ID #REQUIRED>
+
 <!ELEMENT title (#PCDATA)>
 <!ELEMENT author (#PCDATA)>
 <!ELEMENT genre (#PCDATA)>
+
 <!ELEMENT price (#PCDATA)>
+<!ATTLIST price currency CDATA #REQUIRED>
+
+<!ELEMENT image (#PCDATA)>
+
 <!ELEMENT availability EMPTY>
-<!ATTLIST book id ID #REQUIRED>
-<!ATTLIST availability status (in-stock | out-of-stock)>
-<!ATTLIST price currency CDATA #FIXED "MUR">
+<!ATTLIST availability status (in-stock | out-of-stock) #REQUIRED>

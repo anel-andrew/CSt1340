@@ -6,51 +6,128 @@
 
 <catalogue>
 
+    <!-- SCIENCE FICTION -->
+
     <book id="B001">
-        <title>Off Campus</title>
-        <author>Elle Kennedy</author>
-        <genre>Romance</genre>
-        <price currency="MUR">400.00</price>
+        <title>1984</title>
+        <author>George Orwell</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">560.00</price>
+        <image>images/1984.jpg</image>
         <availability status="in-stock"/>
     </book>
 
     <book id="B002">
-        <title>Turtles all the way down</title>
-        <author>John Green</author>
-        <genre>Drama</genre>
-        <price currency="MUR">550.00</price>
+        <title>Dune</title>
+        <author>Frank Herbert</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/dune.jpg</image>
         <availability status="in-stock"/>
     </book>
 
+
+    <!-- ANIME -->
+
     <book id="B003">
-        <title>Drunk</title>
-        <author>Jackson Biko</author>
-        <genre>Drama</genre>
-        <price currency="MUR">700.00</price>
-        <availability status="out-of-stock"/>
+        <title>Naruto Volume 1</title>
+        <author>Masashi Kishimoto</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/naruto.jpg</image>
+        <availability status="in-stock"/>
     </book>
 
     <book id="B004">
-        <title>1984</title>
-        <author>George Orwell</author>
-        <genre>Dystopian</genre>
-        <price currency="MUR">560.00</price>
+        <title>Demon Slayer Volume 1</title>
+        <author>Koyoharu Gotouge</author>
+        <genre>Anime</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/demon-slayer.jpg</image>
         <availability status="in-stock"/>
     </book>
 
+
+    <!-- LITERATURE -->
+
     <book id="B005">
-        <title>Beljar</title>
+        <title>The Bell Jar</title>
         <author>Sylvia Plath</author>
-        <genre>Fiction</genre>
+        <genre>Literature</genre>
         <price currency="MUR">700.00</price>
+        <image>images/bell-jar.jpg</image>
         <availability status="in-stock"/>
     </book>
 
     <book id="B006">
         <title>Purple Hibiscus</title>
-        <author>Chimamanda Adichie</author>
-        <genre>Fantasy</genre>
+        <author>Chimamanda Ngozi Adichie</author>
+        <genre>Literature</genre>
         <price currency="MUR">700.00</price>
+        <image>images/purple-hibiscus.jpg</image>
+        <availability status="out-of-stock"/>
+    </book>
+
+
+    <!-- CHILDREN STORYBOOKS -->
+
+    <book id="B007">
+        <title>Matilda</title>
+        <author>Roald Dahl</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">350.00</price>
+        <image>images/matilda.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B008">
+        <title>Charlotte's Web</title>
+        <author>E.B. White</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">300.00</price>
+        <image>images/charlottes-web.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+
+    <!-- MOTIVATIONAL -->
+
+    <book id="B009">
+        <title>Atomic Habits</title>
+        <author>James Clear</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/atomic-habits.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B010">
+        <title>The 7 Habits of Highly Effective People</title>
+        <author>Stephen R. Covey</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/7-habits.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+
+    <!-- ADULT FICTION -->
+
+    <book id="B011">
+        <title>Off Campus</title>
+        <author>Elle Kennedy</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">400.00</price>
+        <image>images/off-campus.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B012">
+        <title>Drunk</title>
+        <author>Jackson Biko</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">700.00</price>
+        <image>images/drunk.jpg</image>
         <availability status="out-of-stock"/>
     </book>
 
