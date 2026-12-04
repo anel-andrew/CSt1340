@@ -26,11 +26,191 @@
         <availability status="in-stock"/>
     </book>
 
+    <book id="B003">
+        <title>The Martian</title>
+        <author>Andy Weir</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/the-martian.jpg</image>
+        <availability status="in-stock"/>
+        </book>
+
+    <book id="B004">
+        <title>Fahrenheit 451</title>
+        <author>Ray Bradbury</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/fahrenheit-451.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B005">
+        <title>Project Hail Mary</title>
+        <author>Andy Weir</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">750.00</price>
+        <image>images/project-hail-mary.jpg</image>
+        <availability status="out-of-stock"/>
+    </book>
+
+    <book id="B006">
+        <title>Ender's Game</title>
+        <author>Orson Scott Card</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/enders-game.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B007">
+        <title>The Hunger Games</title>
+        <author>Suzanne Collins</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/hunger-games.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B008">
+        <title>Brave New World</title>
+        <author>Aldous Huxley</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">540.00</price>
+        <image>images/brave-new-world.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B009">
+        <title>Foundation</title>
+        <author>Isaac Asimov</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/foundation.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B010">
+        <title>Ready Player One</title>
+        <author>Ernest Cline</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">680.00</price>
+        <image>images/ready-player-one.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B011">
+        <title>Do Androids Dream of Electric Sheep?</title>
+        <author>Philip K. Dick</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">570.00</price>
+        <image>images/androids-dream.jpg</image>
+        <availability status="out-of-stock"/>
+    </book>
+
+    <book id="B012">
+        <title>The Time Machine</title>
+        <author>H. G. Wells</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/time-machine.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B013">
+        <title>The War of the Worlds</title>
+        <author>H. G. Wells</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/war-of-the-worlds.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B014">
+        <title>Neuromancer</title>
+        <author>William Gibson</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/neuromancer.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B015">
+        <title>Snow Crash</title>
+        <author>Neal Stephenson</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">630.00</price>
+        <image>images/snow-crash.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B016">
+        <title>Hyperion</title>
+        <author>Dan Simmons</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">700.00</price>
+        <image>images/hyperion.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B017">
+        <title>Contact</title>
+        <author>Carl Sagan</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">550.00</price>
+        <image>images/contact.jpg</image>
+        <availability status="out-of-stock"/>
+    </book>
+
+    <book id="B018">
+        <title>2001: A Space Odyssey</title>
+        <author>Arthur C. Clarke</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/2001-space-odyssey.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B019">
+        <title>Children of Time</title>
+        <author>Adrian Tchaikovsky</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">720.00</price>
+        <image>images/children-of-time.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B020">
+        <title>Dark Matter</title>
+        <author>Blake Crouch</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/dark-matter.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B021">
+        <title>Red Rising</title>
+        <author>Pierce Brown</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">610.00</price>
+        <image>images/red-rising.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B022">
+        <title>The Three-Body Problem</title>
+        <author>Liu Cixin</author>
+        <genre>Science Fiction</genre>
+        <price currency="MUR">690.00</price>
+        <image>images/three-body-problem.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
 
     <!-- ANIME -->
 
-    <book id="B003">
-        <title>Naruto Volume 1</title>
+    <book id="B023">
+        <title>Naruto</title>
         <author>Masashi Kishimoto</author>
         <genre>Anime</genre>
         <price currency="MUR">450.00</price>
@@ -38,8 +218,8 @@
         <availability status="in-stock"/>
     </book>
 
-    <book id="B004">
-        <title>Demon Slayer Volume 1</title>
+    <book id="B024">
+        <title>Demon Slayer</title>
         <author>Koyoharu Gotouge</author>
         <genre>Anime</genre>
         <price currency="MUR">480.00</price>
@@ -47,10 +227,190 @@
         <availability status="in-stock"/>
     </book>
 
+    <book id="B025">
+        <title>One Piece Volume 100</title>
+        <author>Eiichiro Oda</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/one-piece.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B026">
+        <title>My Hero Academia Volume 37</title>
+        <author>Kohei Horikoshi</author>
+        <genre>Anime</genre>
+        <price currency="MUR">470.00</price>
+        <image>images/my-hero-academia.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B027">
+        <title>Attack on Titan Volume 1</title>
+        <author>Hajime Isayama</author>
+        <genre>Anime</genre>
+        <price currency="MUR">490.00</price>
+        <image>images/attack-on-titan.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B028">
+        <title>Death Note</title>
+        <author>Tsugumi Ohba</author>
+        <genre>Anime</genre>
+        <price currency="MUR">460.00</price>
+        <image>images/death-note.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B029">
+        <title>Jujutsu Kaisen</title>
+        <author>Gege Akutami</author>
+        <genre>Anime</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/jujutsu-kaisen.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B030">
+        <title>Tokyo Ghoul</title>
+        <author>Sui Ishida</author>
+        <genre>Anime</genre>
+        <price currency="MUR">500.00</price>
+        <image>images/tokyo-ghoul.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B031">
+        <title>Bleach</title>
+        <author>Tite Kubo</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/bleach.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B032">
+        <title>Spy x Family</title>
+        <author>Tatsuya Endo</author>
+        <genre>Anime</genre>
+        <price currency="MUR">470.00</price>
+        <image>images/spy-family.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B033">
+        <title>Chainsaw Man</title>
+        <author>Tatsuki Fujimoto</author>
+        <genre>Anime</genre>
+        <price currency="MUR">490.00</price>
+        <image>images/chainsaw-man.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B034">
+        <title>Haikyu!!</title>
+        <author>Haruichi Furudate</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/haikyu.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B035">
+        <title>Fullmetal Alchemist</title>
+        <author>Hiromu Arakawa</author>
+        <genre>Anime</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/fullmetal-alchemist.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B036">
+        <title>Sailor Moon</title>
+        <author>Naoko Takeuchi</author>
+        <genre>Anime</genre>
+        <price currency="MUR">460.00</price>
+        <image>images/sailor-moon.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B037">
+        <title>Black Clover</title>
+        <author>Yuki Tabata</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/black-clover.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B038">
+        <title>Blue Lock</title>
+        <author>Muneyuki Kaneshiro</author>
+        <genre>Anime</genre>
+        <price currency="MUR">470.00</price>
+        <image>images/blue-lock.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B039">
+        <title>Dr. Stone</title>
+        <author>Riichiro Inagaki</author>
+        <genre>Anime</genre>
+        <price currency="MUR">460.00</price>
+        <image>images/dr-stone.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B040">
+        <title>Hunter x Hunter</title>
+        <author>Yoshihiro Togashi</author>
+        <genre>Anime</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/hunter-x-hunter.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B041">
+        <title>Fruits Basket</title>
+        <author>Natsuki Takaya</author>
+        <genre>Anime</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/fruits-basket.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B042">
+        <title>Ouran High School Host Club Vol. 2</title>
+        <author>Bisco Hatori</author>
+        <genre>Anime</genre>
+        <price currency="MUR">460.00</price>
+        <image>images/ouran-host-club.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B043">
+        <title>Vinland Saga</title>
+        <author>Makoto Yukimura</author>
+        <genre>Anime</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/vinland-saga.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B044">
+        <title>Tokyo Revengers Volume 15-16</title>
+        <author>Ken Wakui</author>
+        <genre>Anime</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/tokyo-revengers.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
 
     <!-- LITERATURE -->
 
-    <book id="B005">
+    <book id="B045">
         <title>The Bell Jar</title>
         <author>Sylvia Plath</author>
         <genre>Literature</genre>
@@ -59,7 +419,7 @@
         <availability status="in-stock"/>
     </book>
 
-    <book id="B006">
+    <book id="B046">
         <title>Purple Hibiscus</title>
         <author>Chimamanda Ngozi Adichie</author>
         <genre>Literature</genre>
@@ -68,10 +428,189 @@
         <availability status="out-of-stock"/>
     </book>
 
+    <book id="B047">
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <genre>Literature</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/to-kill-a-mockingbird.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B048">
+        <title>Pride and Prejudice</title>
+        <author>Jane Austen</author>
+        <genre>Literature</genre>
+        <price currency="MUR">500.00</price>
+        <image>images/pride-and-prejudice.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B049">
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <genre>Literature</genre>
+        <price currency="MUR">550.00</price>
+        <image>images/the-great-gatsby.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B050">
+        <title>Jane Eyre</title>
+        <author>Charlotte Bronte</author>
+        <genre>Literature</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/jane-eyre.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B051">
+        <title>Wuthering Heights</title>
+        <author>Emily Bronte</author>
+        <genre>Literature</genre>
+        <price currency="MUR">530.00</price>
+        <image>images/wuthering-heights.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B052">
+        <title>Little Women</title>
+        <author>Louisa May Alcott</author>
+        <genre>Literature</genre>
+        <price currency="MUR">490.00</price>
+        <image>images/little-women.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B053">
+        <title>The Book Thief</title>
+        <author>Markus Zusak</author>
+        <genre>Literature</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/the-book-thief.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B054">
+        <title>Of Mice and Men</title>
+        <author>John Steinbeck</author>
+        <genre>Literature</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/of-mice-and-men.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B055">
+        <title>Great Expectations</title>
+        <author>Charles Dickens</author>
+        <genre>Literature</genre>
+        <price currency="MUR">550.00</price>
+        <image>images/great-expectations.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B056">
+        <title>The Old Man and the Sea</title>
+        <author>Ernest Hemingway</author>
+        <genre>Literature</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/jane-eyre-2.jpg</image>
+        <availability status="out-of-stock"/>
+    </book>
+
+    <book id="B057">
+        <title>The Catcher in the Rye</title>
+        <author>J. D. Salinger</author>
+        <genre>Literature</genre>
+        <price currency="MUR">500.00</price>
+        <image>images/catcher-in-the-rye.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B058">
+        <title>Crime and Punishment</title>
+        <author>Fyodor Dostoevsky</author>
+        <genre>Literature</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/crime-and-punishment.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B059">
+        <title>Anna Karenina</title>
+        <author>Leo Tolstoy</author>
+        <genre>Literature</genre>
+        <price currency="MUR">700.00</price>
+        <image>images/anna-karenina.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B060">
+        <title>Things Fall Apart</title>
+        <author>Chinua Achebe</author>
+        <genre>Literature</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/things-fall-apart.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B061">
+        <title>Half of a Yellow Sun</title>
+        <author>Chimamanda Ngozi Adichie</author>
+        <genre>Literature</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/half-yellow-sun.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B062">
+        <title>The Color Purple</title>
+        <author>Alice Walker</author>
+        <genre>Literature</genre>
+        <price currency="MUR">570.00</price>
+        <image>images/the-color-purple.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B063">
+        <title>Beloved</title>
+        <author>Toni Morrison</author>
+        <genre>Literature</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/beloved.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B064">
+        <title>One Hundred Years of Solitude</title>
+        <author>Gabriel Garcia Marquez</author>
+        <genre>Literature</genre>
+        <price currency="MUR">680.00</price>
+        <image>images/one-hundred-years.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B065">
+        <title>The Kite Runner</title>
+        <author>Khaled Hosseini</author>
+        <genre>Literature</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/the-kite-runner.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B066">
+        <title>Memoirs of a Geisha</title>
+        <author>Arthur Golden</author>
+        <genre>Literature</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/memoirs-of-a-geisha.jpg</image>
+        <availability status="in-stock"/>
+    </book>
 
     <!-- CHILDREN STORYBOOKS -->
 
-    <book id="B007">
+    <book id="B067">
         <title>Matilda</title>
         <author>Roald Dahl</author>
         <genre>Children Storybooks</genre>
@@ -80,7 +619,7 @@
         <availability status="in-stock"/>
     </book>
 
-    <book id="B008">
+    <book id="B068">
         <title>Charlotte's Web</title>
         <author>E.B. White</author>
         <genre>Children Storybooks</genre>
@@ -89,10 +628,171 @@
         <availability status="in-stock"/>
     </book>
 
+    <book id="B069">
+        <title>Charlie and the Chocolate Factory</title>
+        <author>Roald Dahl</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">350.00</price>
+        <image>images/charlie-chocolate-factory.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B070">
+        <title>The Very Hungry Caterpillar</title>
+        <author>Eric Carle</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">300.00</price>
+        <image>images/very-hungry-caterpillar.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B071">
+        <title>Alice's Adventures in Wonderland</title>
+        <author>Lewis Carroll</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">400.00</price>
+        <image>images/alice-in-wonderland.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B072">
+        <title>The Lion, the Witch and the Wardrobe</title>
+        <author>C. S. Lewis</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">420.00</price>
+        <image>images/lion-witch-wardrobe.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B073">
+        <title>Harry Potter and the Philosopher's Stone</title>
+        <author>J. K. Rowling</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/harry-potter.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B074">
+        <title>The Gruffalo</title>
+        <author>Julia Donaldson</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">320.00</price>
+        <image>images/the-gruffalo.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B075">
+        <title>Where the Wild Things Are</title>
+        <author>Maurice Sendak</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">350.00</price>
+        <image>images/where-wild-things-are.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B076">
+        <title>Peter Pan</title>
+        <author>J. M. Barrie</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">380.00</price>
+        <image>images/peter-pan.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B077">
+        <title>The Secret Garden</title>
+        <author>Frances Hodgson Burnett</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">390.00</price>
+        <image>images/secret-garden.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B078">
+        <title>Winnie-the-Pooh</title>
+        <author>A. A. Milne</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">330.00</price>
+        <image>images/winnie-the-pooh.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B079">
+        <title>Anne of Green Gables</title>
+        <author>Lucy Maud Montgomery</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">420.00</price>
+        <image>images/anne-green-gables.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B080">
+        <title>The BFG</title>
+        <author>Roald Dahl</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">360.00</price>
+        <image>images/the-bfg.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B081">
+        <title>Fantastic Mr Fox</title>
+        <author>Roald Dahl</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">340.00</price>
+        <image>images/fantastic-mr-fox.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B082">
+        <title>The Tale of Peter Rabbit</title>
+        <author>Beatrix Potter</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">280.00</price>
+        <image>images/peter-rabbit.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B083">
+        <title>Stuart Little</title>
+        <author>E. B. White</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">320.00</price>
+        <image>images/stuart-little.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B084">
+        <title>The Giving Tree</title>
+        <author>Shel Silverstein</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">310.00</price>
+        <image>images/giving-tree.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B085">
+        <title>James and the Giant Peach</title>
+        <author>Roald Dahl</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">360.00</price>
+        <image>images/james-giant-peach.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B086">
+        <title>The Wonderful Wizard of Oz</title>
+        <author>L. Frank Baum</author>
+        <genre>Children Storybooks</genre>
+        <price currency="MUR">390.00</price>
+        <image>images/wizard-of-oz.jpg</image>
+        <availability status="in-stock"/>
+    </book>
 
     <!-- MOTIVATIONAL -->
 
-    <book id="B009">
+    <book id="B087">
         <title>Atomic Habits</title>
         <author>James Clear</author>
         <genre>Motivational</genre>
@@ -101,7 +801,7 @@
         <availability status="in-stock"/>
     </book>
 
-    <book id="B010">
+    <book id="B088">
         <title>The 7 Habits of Highly Effective People</title>
         <author>Stephen R. Covey</author>
         <genre>Motivational</genre>
@@ -110,10 +810,171 @@
         <availability status="in-stock"/>
     </book>
 
+    <book id="B089">
+        <title>Think and Grow Rich</title>
+        <author>Napoleon Hill</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">550.00</price>
+        <image>images/think-and-grow-rich.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B090">
+        <title>Can't Hurt Me</title>
+        <author>David Goggins</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/cant-hurt-me.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B091">
+        <title>How to Win Friends and Influence People</title>
+        <author>Dale Carnegie</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">500.00</price>
+        <image>images/how-to-win-friends.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B092">
+        <title>The Power of Now</title>
+        <author>Eckhart Tolle</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/power-of-now.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B093">
+        <title>Rich Dad Poor Dad</title>
+        <author>Robert T. Kiyosaki</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/rich-dad-poor-dad.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B094">
+        <title>Deep Work</title>
+        <author>Cal Newport</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/deep-work.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B095">
+        <title>Mindset</title>
+        <author>Carol S. Dweck</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">560.00</price>
+        <image>images/mindset.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B096">
+        <title>The Subtle Art of Not Giving a F*ck</title>
+        <author>Mark Manson</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">570.00</price>
+        <image>images/subtle-art.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B097">
+        <title>Grit</title>
+        <author>Angela Duckworth</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">550.00</price>
+        <image>images/grit.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B098">
+        <title>Start with Why</title>
+        <author>Simon Sinek</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/start-with-why.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B099">
+        <title>Man's Search for Meaning</title>
+        <author>Viktor E. Frankl</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">480.00</price>
+        <image>images/mans-search-for-meaning.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B100">
+        <title>The 5 AM Club</title>
+        <author>Robin Sharma</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/5am-club.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B101">
+        <title>Awaken the Giant Within</title>
+        <author>Tony Robbins</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/awaken-giant-within.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B102">
+        <title>The Magic of Thinking Big</title>
+        <author>David J. Schwartz</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">520.00</price>
+        <image>images/magic-thinking-big.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B103">
+        <title>Make Your Bed</title>
+        <author>William H. McRaven</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">450.00</price>
+        <image>images/make-your-bed.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B104">
+        <title>Essentialism</title>
+        <author>Greg McKeown</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/essentialism.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B105">
+        <title>Drive</title>
+        <author>Daniel H. Pink</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">560.00</price>
+        <image>images/drive.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B106">
+        <title>Ikigai</title>
+        <author>Hector Garcia and Francesc Miralles</author>
+        <genre>Motivational</genre>
+        <price currency="MUR">490.00</price>
+        <image>images/ikigai.jpg</image>
+        <availability status="in-stock"/>
+    </book>
 
     <!-- ADULT FICTION -->
 
-    <book id="B011">
+    <book id="B107">
         <title>Off Campus</title>
         <author>Elle Kennedy</author>
         <genre>Adult Fiction</genre>
@@ -122,7 +983,7 @@
         <availability status="in-stock"/>
     </book>
 
-    <book id="B012">
+    <book id="B108">
         <title>Drunk</title>
         <author>Jackson Biko</author>
         <genre>Adult Fiction</genre>
@@ -131,4 +992,183 @@
         <availability status="out-of-stock"/>
     </book>
 
+    <book id="B109">
+        <title>It Ends with Us</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/it-ends-with-us.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B110">
+        <title>The Silent Patient</title>
+        <author>Alex Michaelides</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/the-silent-patient.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B111">
+        <title>Verity</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/verity.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B112">
+        <title>The Seven Husbands of Evelyn Hugo</title>
+        <author>Taylor Jenkins Reid</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">650.00</price>
+        <image>images/evelyn-hugo.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B113">
+        <title>Me Before You</title>
+        <author>Jojo Moyes</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/me-before-you.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B114">
+        <title>Normal People</title>
+        <author>Sally Rooney</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">570.00</price>
+        <image>images/normal-people.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B115">
+        <title>The Midnight Library</title>
+        <author>Matt Haig</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/midnight-library.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B116">
+        <title>Where the Crawdads Sing</title>
+        <author>Delia Owens</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/where-crawdads-sing.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B117">
+        <title>Gone Girl</title>
+        <author>Gillian Flynn</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/gone-girl.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B118">
+        <title>The Housemaid</title>
+        <author>Freida McFadden</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/the-housemaid.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B119">
+        <title>Beach Read</title>
+        <author>Emily Henry</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">580.00</price>
+        <image>images/beach-read.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B120">
+        <title>People We Meet on Vacation</title>
+        <author>Emily Henry</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/people-we-meet-on-vacation.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B121">
+        <title>Ugly Love</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">570.00</price>
+        <image>images/ugly-love.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B122">
+        <title>November 9</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">560.00</price>
+        <image>images/november-9.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B123">
+        <title>The Love Hypothesis</title>
+        <author>Ali Hazelwood</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/love-hypothesis.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B124">
+        <title>Red, White and Royal Blue</title>
+        <author>Casey McQuiston</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">610.00</price>
+        <image>images/red-white-royal-blue.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B125">
+        <title>The Notebook</title>
+        <author>Nicholas Sparks</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">500.00</price>
+        <image>images/the-notebook.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B126">
+        <title>It Starts with Us</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">620.00</price>
+        <image>images/it-starts-with-us.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B127">
+        <title>The Spanish Love Deception</title>
+        <author>Elena Armas</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">590.00</price>
+        <image>images/spanish-love-deception.jpg</image>
+        <availability status="in-stock"/>
+    </book>
+
+    <book id="B128">
+        <title>Reminders of Him</title>
+        <author>Colleen Hoover</author>
+        <genre>Adult Fiction</genre>
+        <price currency="MUR">600.00</price>
+        <image>images/reminders-of-him.jpg</image>
+        <availability status="in-stock"/>
+    </book>
 </catalogue>
