@@ -88,3 +88,22 @@ tbody tr:nth-child(even) {
         padding: 6px;
     }
 } 
+/* Display the original homepage background picture. */
+body.homepage {
+    background-image: url("images/homepage.jpeg");
+}
+
+/* Display the original catalogue background picture. */
+body.catalogue {
+    background-image: url("images/catalogue.jpeg");
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+}
+/* Make both background pictures cover the entire screen. */
+body.homepage,
+body.catalogue {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

@@ -1,118 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset = "UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cottage Bookshop</title>
+
+    <!-- External CSS: the shared stylesheet supplies the existing homepage photograph. -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Playfair+Display:wght@600&amp;display=swap">
+
+    <!-- Internal CSS controls the layout of this page. -->
+    <style>
+        /* These styles apply only to this page. Georgia also works offline. */
+        body.homepage {
+            font: 18px/1.6 Georgia, serif;
+            color: #3e2c23;
+            max-width: 960px;
+            margin: auto;
+            padding: clamp(14px, 4vw, 40px);
+        }
+
+        /* Put cream paper behind the words and leave the photo visible in the gaps. */
+        header, section, footer {
+            background: rgba(255, 248, 231, 0.95);
+            border: 1px solid #b59460;
+            border-radius: 12px;
+            padding: clamp(18px, 4vw, 36px);
+            margin-bottom: 26px;
+            box-shadow: 0 5px 18px #28180d33;
+        }
+
+        header, h2, .catalogue-link, footer {
+            text-align: center;
+        }
+
+        h1 {
+            font: 700 clamp(42px, 8vw, 80px)/1.1 "Cormorant Garamond", Georgia, serif;
+            background: transparent;
+            margin: 0;
+            padding: 0;
+        }
+
+        header p {
+            max-width: 62ch;
+            margin: 20px auto 0;
+        }
+
+        h2 {
+            font: 600 clamp(24px, 4vw, 32px)/1.3 "Playfair Display", Georgia, serif;
+            color: #344c38;
+            background: transparent;
+            margin: 0 0 20px;
+            padding: 0;
+        }
+
+        /* Fit three choices across on larger screens. */
+        .genres, .menu {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            align-items: start;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .genres a, .menu details {
+            display: block;
+            border: 1px solid #b59460;
+            border-radius: 7px;
+            background: #fffaf0;
+            color: #344c38;
+        }
+
+        .genres a {
+            text-align: center;
+            padding: 12px;
+            font-style: italic;
+            text-decoration: none;
+        }
+
+        .catalogue-link {
+            margin: 24px 0 0;
+        }
+
+        .catalogue-link a {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #344c38;
+            color: #fff8e7;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        /* Visitors can open each menu by clicking its heading. */
+        summary {
+            cursor: pointer;
+            padding: 16px;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        summary span {
+            display: block;
+            font-weight: normal;
+            font-size: 16px;
+        }
+
+        .menu ul {
+            padding: 0 18px;
+            list-style: none;
+            margin: 0 0 16px;
+        }
+
+        .menu li {
+            padding: 7px 0;
+            border-top: 1px solid #dccbad;
+        }
+
+        .genres a:hover, .catalogue-link a:hover, summary:hover {
+            background: #854b33;
+            color: white;
+        }
+
+        /* Keep the keyboard selection easy to see. */
+        a:focus-visible, summary:focus-visible {
+            outline: 3px solid currentColor;
+            outline-offset: 3px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fffaf0;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #cdb897;
+            text-align: left;
+        }
+
+        th {
+            background: #573b3b;
+            color: #fff8e7;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f5ead6;
+        }
+
+        footer {
+            background: #344c38;
+            color: #fff8e7;
+            overflow-wrap: anywhere;
+        }
+
+        footer h2, footer a {
+            color: #fff8e7;
+        }
+
+        footer a {
+            text-decoration: underline;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        /* Stack the buttons and menu cards on smaller screens. */
+        @media (max-width: 680px) {
+            .genres, .menu {
+                grid-template-columns: 1fr;
+            }
+
+            th, td {
+                font-size: 16px;
+                padding: 8px;
+            }
+        }
+    </style>
 </head>
-<body>
-    <h1 style="background-color:rgb(87, 59, 59)">Cottage Bookshop</h1>
 
-    <p>Welcome to the Cottage Bookshop! - More than just bookshelves
-        , we're a cozy space in the heart of New York Times Square where you can unwind and let curiosity
-        get the best of you with a book of your choice & steaming hot coffee! 😁
-    </p>
-    
-    <h2 style="background-color: rgb(73, 97, 78);">Genres In Store</h2>
-    <ul>
-        <li>Science Fiction</li>
-        <li>Anime</li>
-        <li>Literature</li>
-        <li>Children Storybooks</li>
-        <li>Motivational</li>
-        <li>Adult Fiction</li>
-    </ul>
-    <p><a href="page2.html">View the book catalogue</a></P>
-    <h2 style="background-color: rgb(73, 97, 78);">CAFE MENU 🧁</h2>
+<body class="homepage">
+    <header>
+        <!-- Inline CSS sets the colour of this heading. -->
+        <h1 style="color: #3e2c23;">Cottage Bookshop</h1>
+        <p>Welcome to the Cottage Bookshop! We’re a cosy space in the heart of
+            Times Square, New York, where you can unwind with a book of your
+            choice and a steaming cup of coffee.</p>
+    </header>
 
-<div class="menu-container">
+    <main>
+        <section>
+            <h2>Genres in Store</h2>
+            <!-- The part after # matches a genre heading on page 2. -->
+            <nav aria-label="Browse books by genre">
+                <ul class="genres">
+                    <li><a href="page2.html#science-fiction">Science Fiction</a></li>
+                    <li><a href="page2.html#anime">Anime</a></li>
+                    <li><a href="page2.html#literature">Literature</a></li>
+                    <li><a href="page2.html#children">Children’s Storybooks</a></li>
+                    <li><a href="page2.html#motivational">Motivational</a></li>
+                    <li><a href="page2.html#adult-fiction">Adult Fiction</a></li>
+                </ul>
+            </nav>
+            <p class="catalogue-link">
+                <a href="page2.html">View the Book Catalogue</a>
+            </p>
+            <p class="catalogue-link">
+                <a href="books.xml">Check prices and availability</a>
+            </p>
+        </section>
 
-    <details class="menu-card">
-        <summary>
-            <h3>☕ Hot Drinks</h3>
-            <p>From $5.00</p>
-            <span>Click to view menu</span>
-        </summary>
+        <section>
+            <h2>Café Menu</h2>
+            <!-- Each heading opens and closes its own list of items. -->
+            <div class="menu">
+                <details>
+                    <summary>Hot Drinks <span>From $5.00</span></summary>
+                    <ul>
+                        <li>Caramel Latte · $5.00</li>
+                        <li>Cappuccino · $5.00</li>
+                        <li>Espresso · $5.00</li>
+                    </ul>
+                </details>
 
-        <ul>
-            <li>Caramel Latte - $5.00</li>
-            <li>Cappuccino - $5.00</li>
-            <li>Espresso - $5.00</li>
-        </ul>
-    </details>
+                <details>
+                    <summary>Pastries <span>From $8.00</span></summary>
+                    <ul>
+                        <li>Croissant · $8.00</li>
+                        <li>Cupcake · $8.00</li>
+                    </ul>
+                </details>
 
-    <details class="menu-card">
-        <summary>
-            <h3>🥐 Pastries</h3>
-            <p>From $8.00</p>
-            <span>Click to view menu</span>
-        </summary>
+                <details>
+                    <summary>Sandwiches <span>From $4.00</span></summary>
+                    <ul>
+                        <li>Chicken Sandwich · $4.00</li>
+                    </ul>
+                </details>
+            </div>
+        </section>
 
-        <ul>
-            <li>Croissant - $8.00</li>
-            <li>Cupcake - $8.00</li>
-        </ul>
-    </details>
+        <section>
+            <h2>Opening Hours</h2>
+            <p>The café closes at 16:00 every day.</p>
+            <table aria-label="Bookshop opening hours">
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Opens</th>
+                        <th scope="col">Closes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday to Thursday</td>
+                        <td>07:00</td>
+                        <td>20:00</td>
+                    </tr>
+                    <tr>
+                        <td>Friday and Saturday</td>
+                        <td>09:00</td>
+                        <td>18:00</td>
+                    </tr>
+                    <tr>
+                        <td>Sundays and public holidays</td>
+                        <td>09:00</td>
+                        <td>13:00</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>We look forward to welcoming you to the Cottage Bookshop!</p>
+        </section>
+    </main>
 
-    <details class="menu-card">
-        <summary>
-            <h3>🥪 Sandwiches</h3>
-            <p>From $4.00</p>
-            <span>Click to view menu</span>
-        </summary>
-
-        <ul>
-            <li>Chicken Sandwich - $4.00</li>
-        </ul>
-    </details>
-
-</div>
-
-    <h2 style="background-color: rgb(73, 97, 78);">Opening Hours⏱️</h2>
-    <h3>Cafe closes at 16:00 everyday</h3>
-    <table cellpadding="10" cellspacing="5">
-        <thead>
-            <tr style="background-color:darkslategray">
-            <th>DAY</th>
-            <th>OPENING TIME</th>
-            <th>CLOSING TIME</th>
-        </tr>
-        </thead>
-        <tr>
-            <td>Monday - Thursday</td>
-            <td>07:00</td>
-            <td>20:00</td>
-        </tr>
-        <tr>
-            <td>Friday & Saturday</td>
-            <td>09:00</td>
-            <td>18:00</td>
-        </tr>
-        <tr>
-            <td>Sundays & Public Holidays</td>
-            <td>09:00</td>
-            <td>13:00</td>
-        </tr>
-        <tfoot>
-            <tr>
-                <td colspan="3" align="center">We look forward to welcoming you to the Cottage Bookshop!.</td>
-            </tr>
-        </tfoot>
-    </table>
-    <h2 style="background-color: rgb(73, 97, 78);">Contact Details</h2>
-    <table height="100" width="100%"cellpadding="15" cellspacing="5">
-        <tr>
-            <th>Address</th>
-            <td>339 Shooper Street , New York Times Square</td>
-        </tr>
-        <tr>
-            <th>Phone Number</th>
-            <td>+230 333 4567</td>
-        </tr>
-        <tr>
-            <th>Email Address</th>
-            <td>cottagebookshop@gmail.com</td>
-        </tr>
-    </table>
+    <footer>
+        <h2>Contact Details</h2>
+        <address>
+            339 Shooper Street, Times Square, New York<br>
+            <a href="tel:+2303334567">+230 333 4567</a><br>
+            <a href="mailto:cottagebookshop@gmail.com">cottagebookshop@gmail.com</a>
+        </address>
+    </footer>
 </body>
 </html>
