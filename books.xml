@@ -3,18 +3,23 @@
 <!DOCTYPE catalogue SYSTEM "books.dtd">
 
 <?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<!--
+    This XML file contains a catalogue of books available at the Cottage Bookshop.
+    Each book entry includes details such as title, author, genre, price, image, and availability status.
+    The structure of this XML file is defined by the accompanying DTD (books.dtd).
+-->
 
-<catalogue>
+<catalogue> <!-- The root element of the catalogue, containing multiple book entries. -->
 
     <!-- SCIENCE FICTION -->
 
-    <book id="B001">
-        <title>1984</title>
-        <author>George Orwell</author>
-        <genre>Science Fiction</genre>
-        <price currency="MUR">560.00</price>
-        <image>images/1984.jpg</image>
-        <availability status="in-stock"/>
+    <book id="B001"> <!-- Each book element has a unique ID attribute. -->
+        <title>1984</title> <!-- The title of the book. -->
+        <author>George Orwell</author> <!-- The author of the book. -->
+        <genre>Science Fiction</genre> <!-- The genre of the book. -->
+        <price currency="MUR">560.00</price> <!-- The price of the book, with a required currency attribute. -->
+        <image>images/1984.jpg</image> <!-- The image file associated with the book. -->
+        <availability status="in-stock"/> <!-- The availability status of the book, which can be either "in-stock" or "out-of-stock". -->
     </book>
 
     <book id="B002">
