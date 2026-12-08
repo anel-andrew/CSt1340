@@ -11,6 +11,44 @@
 
     <!-- Internal CSS controls the layout of this page. -->
     <style>
+        /* Navigation bar that stays at the top of the screen. */
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px;
+            margin-bottom: 26px;
+            background: #344c38;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 5px 18px #28180d33;
+        }
+
+        .topbar a {
+            color: #fff8e7;
+            text-decoration: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+        }
+
+        .topbar a:hover {
+            background: #854b33;
+        }
+
+        /* Stop the bar from covering the section you jump to. */
+        header, section, footer {
+            scroll-margin-top: 80px;
+        }
+
+        /* The links wrap onto more lines on phones, so leave more room. */
+        @media (max-width: 680px) {
+            header, section, footer {
+                scroll-margin-top: 140px;
+            }
+        }
         /* These styles apply only to this page. Georgia also works offline. */
         body.homepage {
             font: 18px/1.6 Georgia, serif;
@@ -184,7 +222,14 @@
 </head>
 
 <body class="homepage">
-    <header>
+    <nav class="topbar" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#genres">Genres</a>
+        <a href="#menu">Café Menu</a>
+        <a href="#hours">Opening Hours</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <header id="about">
         <!-- Inline CSS sets the colour of this heading. -->
         <h1 style="color: #3e2c23;">Cottage Bookshop</h1>
         <p>Welcome to the Cottage Bookshop! We’re a cosy space in the heart of
@@ -193,7 +238,7 @@
     </header>
 
     <main>
-        <section>
+        <section id="genres">
             <h2>Genres in Store</h2>
             <!-- The part after # matches a genre heading on page 2. -->
             <nav aria-label="Browse books by genre">
@@ -214,7 +259,7 @@
             </p>
         </section>
 
-        <section>
+        <section id="menu">
             <h2>Café Menu</h2>
             <!-- Each heading opens and closes its own list of items. -->
             <div class="menu">
@@ -244,7 +289,7 @@
             </div>
         </section>
 
-        <section>
+        <section id="hours">
             <h2>Opening Hours</h2>
             <p>The café closes at 16:00 every day.</p>
             <table aria-label="Bookshop opening hours">
@@ -277,7 +322,7 @@
         </section>
     </main>
 
-    <footer>
+    <footer id="contact">
         <h2>Contact Details</h2>
         <address>
             339 Shooper Street, Times Square, New York<br>
